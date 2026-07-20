@@ -3,6 +3,7 @@ aaron-bond.better-comments@3.0.2
 alefragnani.project-manager@13.1.1
 cardinal90.multi-cursor-case-preserve@1.0.5
 catppuccin.catppuccin-vsc@3.19.0
+davidanson.vscode-markdownlint@0.61.2
 dbaeumer.vscode-eslint@3.0.24
 eamodio.gitlens@18.0.0
 editorconfig.editorconfig@0.18.2
